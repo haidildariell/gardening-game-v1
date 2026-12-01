@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kebun Warna Pak Beni — Game Berkebun</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="app">
+  <header id="topbar">
+    <div class="brand">🌻 Kebun Warna <span>Pak Beni</span></div>
+    <div id="daylabel" class="daylabel">Hari 1 · Musim Semi</div>
+    <div id="coins" class="coins">🪙 30 koin</div>
+    <button id="endday" class="action">🌙 Akhiri Hari (N)</button>
+    <button id="mutebtn" class="action ghost">🔊 Suara Nyala</button>
+  </header>
+  <div id="calendar" class="calendar"></div>
+  <div id="message" class="message info">Selamat datang di Kebun Warna!</div>
+  <main id="layout">
+    <aside id="sidebar">
+      <section id="tools" class="panel"></section>
+      <section id="inventory" class="panel"></section>
+      <section id="shop" class="panel"></section>
+      <section id="order" class="panel"></section>
+      <section class="panel help">
+        <div class="inv-title">⌨️ Cara Main</div>
+        <div class="inv-item">Klik bedeng: tanam / siram / panen</div>
+        <div class="inv-item">1-4 ganti alat · N akhiri hari</div>
+        <div class="inv-item">Panah/WASD gerak kursor · Spasi pakai alat</div>
+        <div class="inv-item">Panen matang = koin otomatis</div>
+        <div class="inv-item">Tanaman musim favorit = harga x2!</div>
+        <div class="inv-item">Penuhi pesanan Bu Sari = bonus</div>
+      </section>
+    </aside>
+    <div id="stage">
+      <canvas id="garden" width="960" height="640"></canvas>
+      <div class="stage-caption">Kebun Pak Beni — klik bedeng untuk menanam, menyiram, dan memanen. Jangan lupa siram tiap hari!</div>
+    </div>
+  </main>
+  <footer id="foot">Kebun Warna Pak Beni — game berkebun original. Tanam, siram, panen, capai target tiap musim!</footer>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,84 @@
+/* styles.css — tampilan Kebun Warna Pak Beni: terang, jenuh, padat. */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { background: #fff8e1; font-family: "Trebuchet MS", Verdana, sans-serif; color: #333; }
+#app { width: 1280px; margin: 0 auto; padding: 8px 10px 4px; }
+
+#topbar {
+  display: flex; align-items: center; gap: 12px;
+  background: linear-gradient(90deg, #2a9d3a, #5ec24a);
+  border-radius: 12px; padding: 8px 14px; color: #fff;
+  box-shadow: 0 2px 0 #1b6b28;
+}
+.brand { font-size: 24px; font-weight: bold; letter-spacing: 0.5px; }
+.brand span { color: #ffd60a; }
+.daylabel { font-size: 16px; font-weight: bold; background: rgba(0,0,0,0.18); padding: 6px 10px; border-radius: 8px; }
+.coins { font-size: 18px; font-weight: bold; background: #ffd60a; color: #5d3a1a; padding: 6px 12px; border-radius: 20px; }
+.action {
+  margin-left: auto; border: none; cursor: pointer; font-weight: bold; font-size: 15px;
+  background: #ff9f1c; color: #fff; padding: 8px 14px; border-radius: 10px;
+  box-shadow: 0 2px 0 #c77d0a;
+}
+.action.ghost { margin-left: 0; background: #fff; color: #2a9d3a; box-shadow: 0 2px 0 #c9c9c9; }
+.action:hover { filter: brightness(1.08); }
+
+.calendar {
+  display: flex; align-items: center; gap: 6px; margin-top: 8px;
+  background: #fff; border: 2px solid #ffd60a; border-radius: 10px; padding: 6px 10px;
+}
+.cal-season { font-weight: bold; font-size: 16px; color: #2a9d3a; margin-right: 6px; }
+.cal-day {
+  display: inline-block; width: 30px; height: 30px; line-height: 30px; text-align: center;
+  border-radius: 8px; background: #e8f9e0; font-weight: bold; font-size: 14px; color: #555;
+}
+.cal-day.done { background: #c8e6c9; color: #2a7a2a; }
+.cal-day.current { background: #ff9f1c; color: #fff; outline: 2px solid #e63946; }
+.cal-next { margin-left: auto; font-weight: bold; color: #888; font-size: 14px; }
+
+.message { margin-top: 8px; padding: 8px 12px; border-radius: 10px; font-size: 15px; font-weight: bold; }
+.message.info { background: #d6ecff; color: #14507e; }
+.message.good { background: #d9f7c4; color: #2a7a2a; }
+.message.warn { background: #ffe1a8; color: #8a5a00; }
+
+#layout { display: flex; gap: 10px; margin-top: 8px; }
+#sidebar { width: 268px; flex: none; display: flex; flex-direction: column; gap: 8px; }
+.panel { background: #fff; border: 2px solid #aee9a0; border-radius: 12px; padding: 10px; }
+.inv-title { font-size: 16px; font-weight: bold; color: #2a9d3a; margin-bottom: 6px; }
+.inv-row { display: flex; justify-content: space-between; font-weight: bold; font-size: 14px; margin-bottom: 6px; }
+.inv-list { margin-top: 6px; }
+.inv-head { font-weight: bold; font-size: 13px; color: #e63946; border-bottom: 1px dashed #ccc; padding-bottom: 2px; margin-bottom: 4px; }
+.inv-item { font-size: 14px; padding: 2px 0; }
+.inv-item.dim { color: #999; }
+.inv-item.good { color: #2a7a2a; font-weight: bold; }
+.target-box { background: #fff3d6; border-radius: 8px; padding: 6px; }
+.target-label { font-size: 13px; font-weight: bold; margin-bottom: 4px; }
+.target-bar { height: 12px; background: #e8dcc0; border-radius: 6px; overflow: hidden; }
+.target-fill { height: 100%; background: linear-gradient(90deg, #ffd60a, #ff9f1c); width: 0%; }
+
+.tool {
+  border: 2px solid #2a9d3a; background: #e8f9e0; color: #2a7a2a; font-weight: bold;
+  font-size: 14px; padding: 6px 10px; border-radius: 8px; cursor: pointer; margin: 0 4px 6px 0;
+}
+.tool.active { background: #2a9d3a; color: #fff; }
+.seed-row { display: flex; flex-wrap: wrap; gap: 4px; align-items: center; }
+.seed-label { font-weight: bold; font-size: 13px; }
+.seed-chip {
+  border: 2px solid #ff9f1c; background: #fff3d6; font-size: 12px; font-weight: bold;
+  padding: 4px 8px; border-radius: 14px; cursor: pointer;
+}
+.seed-chip.active { background: #ff9f1c; color: #fff; }
+
+.shop-row { display: flex; align-items: center; gap: 6px; font-size: 13px; padding: 3px 0; }
+.shop-name { flex: 1; font-weight: bold; }
+.buy {
+  border: none; background: #3a86ff; color: #fff; font-weight: bold; font-size: 12px;
+  padding: 5px 8px; border-radius: 8px; cursor: pointer;
+}
+.buy.big { width: 100%; padding: 8px; font-size: 14px; background: #9b5de5; margin-top: 4px; }
+.buy:disabled { background: #bbb; cursor: default; }
+.buy:hover:not(:disabled) { filter: brightness(1.1); }
+
+#stage { flex: 1; }
+#garden { width: 992px; height: 661px; border-radius: 14px; border: 3px solid #2a9d3a; display: block; background: #7ed957; cursor: pointer; }
+.stage-caption { font-size: 13px; color: #666; padding: 4px 2px; }
+#foot { text-align: center; font-size: 12px; color: #999; padding: 4px 0 2px; }
+.help { background: #f2fbf0; }
